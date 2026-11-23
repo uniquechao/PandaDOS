@@ -268,6 +268,14 @@ bun run build-ui
 
 Read [AGENTS.md](AGENTS.md) and [CLAUDE.md](CLAUDE.md) before contributing.
 
+## Community
+
+Read the [contributing guide](CONTRIBUTING.md) to get started and follow our
+[Code of Conduct](CODE_OF_CONDUCT.md). Use the
+[issue templates](https://github.com/uniquechao/PandaDOS/issues/new/choose) for bugs,
+feature requests, and accessibility feedback. See our [accessibility statement](ACCESSIBILITY.md)
+and [security policy](SECURITY.md) for feedback and private reporting channels.
+
 ## License
 
 PandaDOS is licensed under the [Apache License 2.0](LICENSE).

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security vulnerability / 安全漏洞
+    url: https://github.com/uniquechao/PandaDOS/blob/main/SECURITY.md
+    about: Follow the private reporting instructions / 请按安全政策私下报告漏洞。
+  - name: Contributing guide / 贡献指南
+    url: https://github.com/uniquechao/PandaDOS/blob/main/CONTRIBUTING.md
+    about: Set up development and prepare a contribution / 了解开发环境及贡献流程。

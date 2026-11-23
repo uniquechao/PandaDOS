@@ -1,0 +1,38 @@
+name: Feature request / 功能建议
+description: Describe a use case and desired outcome / 说明使用场景及期望结果
+title: "[Feature] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English and Chinese are welcome / 可使用中文或英文填写。
+        Search existing issues first and use examples with public or fictional data.
+        提交前请搜索已有 Issue，并使用公开或虚构数据举例。
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Problem or use case / 问题或使用场景
+      description: Who is affected, and what are they trying to achieve? / 谁受到影响，希望完成什么？
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome / 期望结果
+      description: Describe observable behavior that would solve the problem / 说明什么可观察的行为能够解决问题。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed approach / 建议方案
+      description: Include examples or sketches if useful / 可附示例或草图。
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives and current workaround / 其他方案及当前绕行方法
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context / 补充信息
+      description: Include relevant workflow, agent, executor, or deployment constraints / 可补充工作流、代理、执行机或部署约束。

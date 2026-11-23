@@ -249,6 +249,13 @@ bun run build-ui
 
 贡献代码前请阅读 [AGENTS.md](AGENTS.md) 和 [CLAUDE.md](CLAUDE.md)。
 
+## 社区参与
+
+欢迎按照[贡献指南](CONTRIBUTING.zh-CN.md)参与改进，并遵守
+[社区行为准则](CODE_OF_CONDUCT.zh-CN.md)。故障、功能建议和无障碍反馈可使用
+[Issue 模板](https://github.com/uniquechao/PandaDOS/issues/new/choose)。
+[无障碍说明](ACCESSIBILITY.zh-CN.md)和[安全政策](SECURITY.zh-CN.md)提供了反馈与私密报告渠道。
+
 ## 许可证
 
 PandaDOS 采用 [Apache License 2.0](LICENSE)。

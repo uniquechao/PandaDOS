@@ -1,0 +1,57 @@
+name: Bug report / 故障报告
+description: Report a reproducible PandaDOS defect / 反馈可复现的故障
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English and Chinese are welcome / 可使用中文或英文填写。
+        Search existing issues first. Send vulnerabilities privately to unqiuechao@qq.com using the security policy.
+        提交前请搜索已有 Issue。安全漏洞请按安全政策私下发送至 unqiuechao@qq.com。
+        Security policy / 安全政策：https://github.com/uniquechao/PandaDOS/blob/main/SECURITY.md
+        Redact tokens, credentials, private paths, project data, and agent sessions from all shared material.
+        分享日志、截图和复现仓库前，请脱敏凭据、私人路径、项目数据及代理会话。
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened? / 遇到了什么问题？
+      description: Describe the actual behavior and its impact / 描述实际表现及影响。
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce / 复现步骤
+      description: Include a minimal example when possible / 如方便，请提供最小复现示例。
+      placeholder: |
+        1. Open / 打开 ...
+        2. Run or select / 执行或选择 ...
+        3. Observe / 观察 ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior / 期望行为
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: PandaDOS version or commit / 版本或提交
+      description: Use the release tag or source commit; say unknown if needed / 填写版本标签或源码提交，不清楚时可写 unknown。
+      placeholder: v2.6.11 or commit SHA
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment / 运行环境
+      description: Include OS, browser, install method, Bun version, Local or SSH executor, and agent CLI/version when relevant / 填写操作系统、浏览器、安装方式，以及相关的 Bun、执行机类型和代理 CLI 版本。
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Redacted logs, screenshots, or workaround / 脱敏日志、截图或绕行方法
+      description: Share only the relevant excerpt / 仅提供相关片段。

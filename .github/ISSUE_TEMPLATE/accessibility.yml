@@ -1,0 +1,45 @@
+name: Accessibility report / 无障碍反馈
+description: Report a barrier to using PandaDOS / 反馈使用 PandaDOS 时遇到的无障碍问题
+title: "[Accessibility] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English and Chinese are welcome / 可使用中文或英文填写。
+        Share only the details needed to reproduce the barrier. Private reports can be emailed to unqiuechao@qq.com.
+        请仅提供复现所需的信息。涉及私人信息时可发送邮件至 unqiuechao@qq.com。
+        Accessibility statement / 无障碍说明：https://github.com/uniquechao/PandaDOS/blob/main/ACCESSIBILITY.md
+  - type: textarea
+    id: barrier
+    attributes:
+      label: Affected screen and barrier / 受影响的页面与使用障碍
+      description: Describe what you were trying to do and what prevented it / 说明希望完成的操作及受到的阻碍。
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce / 复现步骤
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected accessible behavior / 期望的无障碍行为
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Version, browser, and operating system / 版本、浏览器与操作系统
+    validations:
+      required: true
+  - type: textarea
+    id: assistive-technology
+    attributes:
+      label: Assistive technology and relevant settings / 辅助技术与相关设置
+      description: If relevant, include screen reader, keyboard-only use, zoom, or other settings / 如相关，可填写读屏软件、纯键盘操作、缩放比例或其他设置。
+  - type: textarea
+    id: workaround
+    attributes:
+      label: Workaround or redacted supporting material / 绕行方法或脱敏补充材料
